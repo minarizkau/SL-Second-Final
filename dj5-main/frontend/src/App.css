@@ -1,0 +1,318 @@
+/* Soul Alignment Custom Styles - Black & Silver Metallic Theme */
+
+/* CSS Variables for Black & Silver Metallic Colors */
+:root {
+  /* Primary Brand Colors - Black & Silver Metallic */
+  --color-primary: #C0C0C0;        /* Silver */
+  --color-primary-dark: #808080;   /* Dark Silver/Gray */
+  --color-primary-light: #E8E8E8;  /* Light Silver */
+  
+  --color-secondary: #404040;      /* Charcoal Gray */
+  --color-secondary-dark: #1A1A1A; /* Very Dark Gray */
+  --color-secondary-light: #606060; /* Medium Gray */
+  
+  --color-accent: #FFFFFF;         /* Pure White */
+  --color-accent-gold: #B8B8B8;    /* Muted Silver */
+  
+  /* Backgrounds */
+  --color-bg-primary: #000000;     /* Pure Black */
+  --color-bg-secondary: #0a0a0a;   /* Deep Black */
+  --color-bg-tertiary: #151515;    /* Dark Gray */
+  
+  /* Text Colors */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: rgba(255, 255, 255, 0.8);
+  --color-text-muted: rgba(255, 255, 255, 0.6);
+  
+  /* Psytrance Fonts */
+  --font-primary: 'Audiowide', sans-serif;      /* Main headings and titles */
+  --font-secondary: 'Electrolize', sans-serif;  /* Body text and paragraphs */
+  --font-accent: 'Orbitron', sans-serif;        /* Special elements */
+}
+
+/* Global Font Application */
+* {
+  font-family: var(--font-secondary) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary) !important;
+  letter-spacing: 0.05em;
+}
+
+button {
+  font-family: var(--font-primary) !important;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-bg-primary);
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-secondary) !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-primary), var(--color-secondary));
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--color-primary-light), var(--color-secondary-light));
+}
+
+/* Selection color */
+::selection {
+  background-color: var(--color-primary);
+  color: black;
+}
+
+::-moz-selection {
+  background-color: var(--color-primary);
+  color: black;
+}
+
+/* Font Display Class */
+.font-display {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* Font Mono Class */
+.font-mono {
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 0.05em;
+}
+
+/* Metallic Gradient Text Effect */
+.gradient-text {
+  background: linear-gradient(135deg, #E8E8E8, #808080, #C0C0C0, #FFFFFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gradient Background Overlays */
+.gradient-overlay-silver {
+  background: linear-gradient(135deg, rgba(192, 192, 192, 0.1), rgba(64, 64, 64, 0.1));
+}
+
+.gradient-overlay-dark {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.8));
+}
+
+/* Metallic Glow Effects */
+.glow-silver {
+  box-shadow: 0 0 20px rgba(192, 192, 192, 0.3);
+}
+
+.glow-white {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+/* Button Styles - Metallic Silver Gradient */
+.btn-primary {
+  background: linear-gradient(135deg, #C0C0C0, #808080, #E8E8E8);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(192, 192, 192, 0.4);
+}
+
+/* Card Hover Effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Bounce Animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0) translateX(-50%);
+  }
+  50% {
+    transform: translateY(-10px) translateX(-50%);
+  }
+}
+
+.animate-bounce {
+  animation: bounce 2s infinite;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* Pulse Animation for CTAs */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse 3s ease-in-out infinite;
+}
+
+/* Shimmer Effect */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.1) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Hover transitions for interactive elements */
+button,
+a,
+.interactive {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Link Hover Effect */
+a:hover {
+  text-decoration-color: var(--color-primary);
+}
+
+/* Image optimization and effects */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.img-hover {
+  transition: transform 0.5s ease, filter 0.3s ease;
+}
+
+.img-hover:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+/* Loading State */
+.loading-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-bg-secondary) 25%,
+    var(--color-bg-tertiary) 50%,
+    var(--color-bg-secondary) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Glass Morphism Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Metallic Glow Text Effect */
+.neon-text {
+  text-shadow: 
+    0 0 10px var(--color-primary),
+    0 0 20px var(--color-primary),
+    0 0 30px var(--color-accent);
+}
+
+/* Hero Section Enhancements */
+.hero-gradient {
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.3) 0%,
+    rgba(192, 192, 192, 0.1) 50%,
+    rgba(0, 0, 0, 0.8) 100%
+  );
+}
+
+/* Section Dividers */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-primary),
+    var(--color-accent),
+    transparent
+  );
+}
+
+/* Focus States for Accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 1920px) {
+  html {
+    font-size: 18px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  nav,
+  .no-print {
+    display: none !important;
+  }
+}
